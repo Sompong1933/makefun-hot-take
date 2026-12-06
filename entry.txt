@@ -1,0 +1,1 @@
+AI coding agents did not lower the bar for code quality; they exposed that the bar was already on the floor and reviewers were just pretending to hold it up.
